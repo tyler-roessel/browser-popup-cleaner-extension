@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Popup Cleaner Options</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="options">
+    <main>
+      <header>
+        <h1>Popup Cleaner Options</h1>
+        <p>Manage the hostnames where Popup Cleaner is enabled.</p>
+      </header>
+
+      <form id="addHostForm">
+        <label for="hostInput">Hostname</label>
+        <div class="host-add">
+          <input id="hostInput" name="host" type="text" placeholder="example.com" autocomplete="off">
+          <button type="submit">Add</button>
+        </div>
+      </form>
+
+      <section>
+        <h2>Enabled sites</h2>
+        <ul id="hostList"></ul>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Popup Cleaner",
+  "version": "0.1.0",
+  "description": "User-controlled popup and overlay cleanup for sites you choose.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Popup Cleaner"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["page-guard.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

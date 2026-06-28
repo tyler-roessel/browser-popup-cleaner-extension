@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Popup Cleaner</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <main>
+      <header>
+        <h1>Popup Cleaner</h1>
+        <p id="host">Loading...</p>
+      </header>
+
+      <label class="switch-row">
+        <span>Enable on this site</span>
+        <input id="enabled" type="checkbox">
+      </label>
+
+      <section class="controls" aria-label="Cleanup options">
+        <label>
+          <input id="blockWindowOpen" type="checkbox">
+          Block popup windows
+        </label>
+        <label>
+          <input id="blockTargetBlank" type="checkbox">
+          Block forced new tabs
+        </label>
+        <label>
+          <input id="cleanOverlays" type="checkbox">
+          Remove obvious overlays
+        </label>
+        <label>
+          <input id="restoreScroll" type="checkbox">
+          Restore page scrolling
+        </label>
+      </section>
+
+      <footer>
+        <button id="save" type="button">Apply</button>
+        <a href="options.html" target="_blank" rel="noreferrer">Options</a>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
